@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:  #f5f5dc;
+    background: linear-gradient(135deg, #2c3e50, #4ca1af); 
+}
+body::before {
+    content: "";
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    background: #38bdf8;
+    filter: blur(120px);
+    top: 10%;
+    left: 60%;
+    z-index: -1;
+    opacity: 0.3;
+}
+/* nav h2{
+    display: inline;
+}
+nav ul{
+    display: inline;
+    position: relative;
+    left: 60%;
+}
+nav li{
+    display: inline;
+    padding: 15px;
+    font-size: 20px;
+} */
+ nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    align-items: center;
+}
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+a{
+    text-decoration: none;
+    color:#f8fafc;
+}
+
+.bo{
+    margin-top: 12%;
+    margin-left: 10%;
+    font-size: 30px;
+    width: 70vw;
+    height: 55vh;
+    border-left: 4px solid #38bdf8;;
+    padding-left: 20px;
+}
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    color: #f8fafc;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+ul li{
+    margin-top: 10px;
+}
+
+.project-card {
+    background-color: #203f71;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+    
+}
+
+.box{
+    background-color:  #1e2a33;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 10px;
+}
+.box:nth-child(even) {
+    border-left: 4px solid #38bdf8;
+}
+.box:nth-child(odd) {
+    border-right: 4px solid #38bdf8;
+}
+.skills li {
+    background: #203f71;
+    padding: 10px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 8px;
+    font-size: 16px;
+}
+#contact {
+    text-align: center;
+}
+#contact i {
+    color: #38bdf8;
+    margin-right: 10px;
+}
+.edu-item {
+    border-left: 3px solid var(--accent);
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.edu-item h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.edu-place {
+    font-weight: bold;
+    opacity: 0.9;
+}
+
+.edu-year {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.edu-desc {
+    margin-top: 5px;
+    line-height: 1.5;
+}
